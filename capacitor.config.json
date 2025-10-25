@@ -1,0 +1,6 @@
+{
+  "appId": "com.nabd.ai",
+  "appName": "Nabd AI",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
